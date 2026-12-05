@@ -5,12 +5,12 @@ description = "Стриминг музыки с Яндекс Станции на
 requires-python = ">=3.11"
 dependencies = [
     "aiohttp==3.14.5",
-    "fastapi==0.163.1",
+    "fastapi==0.165.0",
     "injector==0.24.0",
-    "pydantic==2.14.3",
+    "pydantic==2.14.4",
     "pydantic-settings==2.16.3",
     "upnpclient==2.0.3",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
     "yandex-music==3.2.2",
     "zeroconf==0.154.0",
 ]
@@ -22,7 +22,7 @@ dev = [
     "flake8-bugbear",
     "flake8-docstrings",
     "flake8-isort",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "isort",
     "mypy",
     "pytest==9.2.0",
